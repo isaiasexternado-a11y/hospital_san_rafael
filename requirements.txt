@@ -1,0 +1,10 @@
+streamlit
+base64
+matplotlib.pyplot
+seaborn 
+plotly.express 
+pandas 
+numpy 
+io
+os
+PIL
