@@ -8,3 +8,5 @@ numpy
 io
 os
 PIL
+datetime
+plotly.graph_objects
